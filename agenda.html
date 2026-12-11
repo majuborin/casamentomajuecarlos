@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Salvar na agenda · Maria Julia e Carlos</title>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#fbf3ec;color:#5b5e2a;font:18px/1.5 Georgia,serif;text-align:center;padding:24px}
+a{display:block;margin:12px auto;max-width:320px;padding:14px 20px;border:1.6px solid #6b6e2f;border-radius:999px;color:#5b5e2a;text-decoration:none}
+</style>
+</head>
+<body>
+<div>
+  <p>Salvar na agenda<br>Casamento Maria Julia e Carlos · 18/09/2027, às 16h</p>
+  <a id="ios" href="convite.ics">iPhone / Outlook</a>
+  <a id="g" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Casamento+Maria+Julia+e+Carlos&amp;dates=20270918T160000%2F20270918T160000&amp;ctz=America%2FSao_Paulo&amp;location=Novale+Eventos%2C+Estrada+Municipal+Ant%C3%B4nio+Vicentini%2C+Pardinho+-+SP&amp;details=Save+the+date!+Cerim%C3%B4nia+%C3%A0s+16h.">Google Agenda</a>
+</div>
+<script>
+{
+  const ua=navigator.userAgent, ios=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
+  location.replace(document.getElementById(ios?'ios':'g').href);
+}
+</script>
+</body>
+</html>

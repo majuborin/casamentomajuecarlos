@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Casamento MJ e C//Save the date//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Sao_Paulo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:-0300
+TZOFFSETTO:-0300
+TZNAME:-03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:casamento-mariajulia-carlos-20270918@savethedate
+DTSTAMP:20261211T170000Z
+DTSTART;TZID=America/Sao_Paulo:20270918T160000
+SUMMARY:Casamento Maria Julia e Carlos
+LOCATION:Novale Eventos\, Estrada Municipal Antônio Vicentini\, Zona Rural\, Pardinho - SP
+DESCRIPTION:Save the date! Cerimônia às 16h. Convite formal a seguir.\nComo chegar: https://www.google.com/maps/search/?api=1&query=Novale+Restaurante+e+Eventos+Pardinho+SP
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Casamento Maria Julia e Carlos amanhã
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
